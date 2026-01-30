@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environment variables
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# Project specific
+datasets/data/
+datasets/data.tar
+outputs/
+logs/
+*.log
+
+# Windows
+Thumbs.db

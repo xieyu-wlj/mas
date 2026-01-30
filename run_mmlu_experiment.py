@@ -25,6 +25,8 @@ sys.path.insert(0, str(project_root))
 from core.llm_provider import LLMProvider
 from config import Settings
 from core.graph_environment import GraphEnvironment
+from datasets.mmlu_loader import MMLUDataset
+from agents.personas import Mathematician, CodeEngineer, Philosopher, Artist
 
 def format_question(item):
     return f"""Question: {item['question']}
